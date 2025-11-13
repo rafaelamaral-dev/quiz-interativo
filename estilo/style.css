@@ -1,0 +1,60 @@
+/* RESET E FUNDO */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Centraliza o quiz verticalmente */
+}
+
+/* CONTÊINER PRINCIPAL DO QUIZ */
+.quiz-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px; /* Limita a largura em telas grandes */
+    text-align: center;
+}
+
+header h1 {
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+/* ÁREA DE CARREGAMENTO */
+#loading-message {
+    padding: 20px;
+    color: #555;
+    font-style: italic;
+}
+
+/* ESTILIZAÇÃO DO BOTÃO CTA */
+.cta-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+/* CLASSE PARA ESCONDER ELEMENTOS COM JS */
+.hidden {
+    display: none;
+}
