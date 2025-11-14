@@ -58,3 +58,49 @@ header h1 {
 .hidden {
     display: none;
 }
+
+/* --- ESTILOS ADICIONAIS PARA O QUIZ --- */
+
+.question-text {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.answer-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #e9ecef;
+    color: #333;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.answer-button:hover {
+    background-color: #dee2e6;
+}
+
+/* Estilos para o feedback (que usaremos depois) */
+.answer-button.correct {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+    font-weight: bold;
+}
+
+.answer-button.incorrect {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+    font-weight: bold;
+}
