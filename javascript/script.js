@@ -40,11 +40,13 @@ async function fetchQuestions() {
 
         // 7. Remove a mensagem de carregamento e inicia o quiz
         loadingMessage.remove(); 
+        document.querySelector('.quiz-container header p').textContent = '';
         displayQuestion();
 
     } catch (error) {
         // 8. Tratamento de Erro: Se qualquer 'await' ou 'throw' falhar, o código vem para cá.
         console.error('Falha ao carregar as perguntas:', error);
+        document.querySelector('.quiz-container header p').textContent = '';
         loadingMessage.textContent = `Erro ao carregar perguntas: ${error.message}. Verifique a sua conexão.`;
     }
 }
